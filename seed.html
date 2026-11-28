@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>seed</title></head><body>
+<script>
+try {
+  var st = {
+    version: 1,
+    days: { "2020-02-02": { study: [{ id: "t1", text: "自检记录" }], other: [] } },
+    ui: { tab: "day", date: "2020-02-02" },
+    meta: { updatedAt: new Date().toISOString() }
+  };
+  localStorage.setItem("daylio-v1", JSON.stringify(st));
+  localStorage.setItem("daylio-sync-code", "selftest1");
+  localStorage.setItem("daylio-sync-ts", "0");
+} catch (e) {}
+setTimeout(function(){ location.replace("./?code=selftest1"); }, 300);
+</script></body></html>
